@@ -1,0 +1,74 @@
+---
+title: 772-892 Agricultural Economics Assignment
+format: html
+---
+
+Here is your assignment converted into clean **Markdown** format:
+
+---
+
+# Step 1: Get your data
+
+* Acquire at least **two datasets** that contain at least **50 observations** each.
+* This can be your own data or data acquired from an online source.
+* You need to **join two or more datasets** – hence, they must have a set of suitable **ID variables**.
+* The joined dataset must have at least **six variables**, excluding the join columns.
+* Provide the dataset’s **source**.
+* **Do not manipulate** the dataset in Excel – all work must be done in R.
+* If you struggle to find a suitable dataset, come see me.
+
+---
+
+# Step 2: Preparing your data
+
+1. **Research question** – [5 marks]
+   Clearly and concisely state your research question. This step does not involve coding.
+
+2. **Data cleaning** – [5 marks]
+
+   * Import the datasets.
+   * Reshape the data if needed.
+   * Ensure all vectors are in the correct format.
+   * Ensure variable names are in lowercase, with no special characters. Replace spaces with underscores (`_`).
+   * Join the datasets to create a dataframe called `df`. Larger datasets will earn more marks.
+
+---
+
+# Step 3: Analysis using `df`
+
+3. **New variables** – [5 marks]
+   Create at least two new variables for later use.
+
+4. **Exploratory Data Analysis (EDA)** – [30 marks]
+
+   * Conduct a suitable EDA.
+   * Include at least **three visualisations** (not limited to three).
+   * Provide accompanying **interpretation text**.
+
+5. **Summary statistics** – [15 marks]
+   Calculate relevant summary and other statistics.
+
+6. **Additional plots** – [15 marks]
+   Create at least two useful plots (different from those in the EDA).
+
+7. **Statistical or regression analysis** – [15 marks]
+
+   * Perform a relevant analysis, preferably useful for your thesis.
+   * Marks awarded for suitability and originality.
+
+8. **Code quality** – [10 marks]
+   Evaluated on:
+
+   * Does your code run without issues?
+   * Is it clear and concise?
+   * Are code blocks broken up and well described?
+
+---
+# Submission Guidelines
+
+* **Total: 100 marks**
+* Share the original data and code with me on **OneDrive**.
+* If your code fails to run, you will be required to fix it.
+* **Late penalty**: 2 marks subtracted per day.
+* **Due date**: 27 October, 23:59.
+
