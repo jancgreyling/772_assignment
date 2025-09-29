@@ -32,6 +32,20 @@ Here is your assignment converted into clean **Markdown** format:
    * Ensure variable names are in lowercase, with no special characters. Replace spaces with underscores (`_`).
    * Join the datasets to create a dataframe called `df`. Larger datasets will earn more marks.
 
+```{r}
+#create some example data
+library(dplyr)
+data1 <- data.frame(id = 1:60,
+                    age = sample(18:65, 60, replace = TRUE),
+                    income = sample(30000:100000, 60, replace = TRUE))
+data2 <- data.frame(id = 1:60,
+                    education = sample(c("High School", "Bachelor's", "Master's", "PhD"), 60, replace = TRUE),
+                    region = sample(c("North", "South", "East", "West"), 60, replace = TRUE))
+#join datasets
+df <- left_join(data1, data2, by = "id")
+
+```
+
 ---
 
 # Step 3: Analysis using `df`
